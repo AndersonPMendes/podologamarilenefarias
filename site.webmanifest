@@ -1,0 +1,11 @@
+{
+  "name": "Podóloga Marilene do Carmo Farias",
+  "short_name": "Podóloga Marilene",
+  "description": "Podologia clínica e preventiva em Sumaré - SP.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fde7ee",
+  "theme_color": "#fde7ee",
+  "lang": "pt-BR",
+  "icons": [{ "src": "/img/perfil.jpg", "sizes": "150x150", "type": "image/jpeg" }]
+}
