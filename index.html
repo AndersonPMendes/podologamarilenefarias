@@ -41,7 +41,7 @@
     "https://podologamarilenefarias.vercel.app/img/atendimento.jpg",
     "https://podologamarilenefarias.vercel.app/img/marilene.jpg"
   ],
-  "logo": "https://podologamarilenefarias.vercel.app/img/perfil.jpg",
+  "logo": "https://podologamarilenefarias.vercel.app/img/logo.png",
   "telephone": "+55-19-99241-6378",
   "medicalSpecialty": "Podiatric",
   "address": {
@@ -143,7 +143,8 @@
     border:1px solid rgba(17,17,17,.08);border-radius:999px;transition:box-shadow .4s var(--ease),background .4s}
   header.nav.scrolled{box-shadow:0 10px 40px -12px rgba(17,17,17,.25);background:rgba(255,245,248,.85)}
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}
-  .brand-mark{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--ink)}
+  .brand-logo{height:62px;width:auto;margin-block:-12px;transition:transform .5s var(--ease)}
+  .brand:hover .brand-logo{transform:scale(1.05) rotate(-1deg)}
   /* hero photo */
   .hero-card .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;transform:scale(1.08);animation:kenburns 16s ease-in-out infinite alternate}
   @keyframes kenburns{to{transform:scale(1.18) translate(-2%,-2%)}}
@@ -331,6 +332,7 @@
   .foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
   .big-name{font-family:"Fraunces",serif;font-size:clamp(40px,8vw,120px);line-height:.95;letter-spacing:-.04em;margin-bottom:40px}
   .big-name em{font-style:italic}
+  .foot-logo{width:min(560px,100%);height:auto;margin:0 0 40px -2%}
   .credit{font-size:13px;color:var(--muted);margin-top:6px}
   .credit a{color:var(--ink);font-weight:800;background:linear-gradient(var(--pink-300),var(--pink-300)) 0 100%/0 40% no-repeat;transition:background-size .45s var(--ease)}
   .credit a:hover{background-size:100% 40%}
@@ -465,8 +467,7 @@
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
   <a href="#inicio" class="brand">
-    <img class="brand-mark" src="img/perfil.jpg" alt="Foto da Podóloga Marilene" width="36" height="36" />
-    <span>Marilene Farias<small>Podologia · Sumaré</small></span>
+    <img class="brand-logo" src="img/logo.png" alt="Podóloga Marilene C. Farias" width="900" height="386" fetchpriority="high" />
   </a>
   <nav aria-label="Principal">
     <ul>
@@ -787,7 +788,7 @@
 
 <footer>
   <div class="container">
-    <div class="big-name reveal">Podóloga<br><em>Marilene do Carmo Farias</em></div>
+    <img class="foot-logo reveal" src="img/logo.png" alt="Podóloga Marilene do Carmo Farias" width="900" height="386" loading="lazy" />
     <div class="foot-cols">
       <div><h5>Podologia em Sumaré</h5><ul><li>Cuidado técnico e humano para a saúde dos seus pés.</li><li>Star Bella · Rua José Vedovatto, 751 · Parque das Nações</li></ul></div>
       <div><h5>Navegação</h5><ul><li><a href="#servicos">Serviços</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="#contato">Endereço e horários</a></li></ul></div>
